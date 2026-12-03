@@ -34,7 +34,7 @@ const experiences: ExperienceEntry[] = [
         description: [
           "Owned development of HubSpot and Salesforce integrations, replacing manual spreadsheet imports with one-click syncing of contact and company data, reducing CRM data import from days to minutes.",
           "Onboarded customer IT and sales teams through OAuth setup, property mapping, and custom logistics filters; debugged issues live and shipped follow-up fixes in one-day feedback cycles.",
-          "Implemented AWS KMS envelope encryption for OAuth tokens. Led SOC 2 readiness including AWS network separation, VPCs, Twingate VPN, Firebase MFA, and Heroku connectivity to AWS.",
+          "Implemented AWS KMS envelope encryption for OAuth. Led SOC 2 readiness including AWS network separation, VPCs, Twingate VPN, Firebase MFA, and Heroku connectivity to AWS.",
           "Built data ingestion pipelines with BullMQ, AWS S3, and Snowflake.",
           "Shipped CRM features through spec-driven AI-assisted development, using product requirements, implementation plans, stacked PRs, and human review; established automated testing with GitHub Actions, Jest, and Playwright, and managed CodeRabbit PR reviews.",
         ],
@@ -55,7 +55,7 @@ const experiences: ExperienceEntry[] = [
         description: [
           "Led a five-person Cards team, owning roadmap delivery for Apple Pay and Google Wallet integrations, and supporting Mastercard physical-card rollout.",
           "Implemented web-based card PIN entry and issuer integration. Worked directly with issuer engineers to diagnose, test, and unblock delivery.",
-          "Coached engineers. Managed performance review. Moved from sync to async daily stand-ups, and project status updates through Linear.",
+          "Coached engineers. Managed performance review. Implemented async agile. Improved team morale, and delivered projects ahead of schedule.",
         ],
       },
     ],
@@ -142,7 +142,7 @@ const experiences: ExperienceEntry[] = [
         location: "Amsterdam, Netherlands",
         locationType: "On-site",
         description: [
-          "Developed self-service support tools used by millions of users.",
+          "Developed self-service support tools used by million+ users.",
           "Built Chrome extension for ML team to manage experiment settings.",
           "Ran customer-service A/B experiments and user research sessions."
         ],
